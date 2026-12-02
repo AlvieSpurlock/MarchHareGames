@@ -1,0 +1,8 @@
+# Files in the repo that should NOT be published on the website
+.git
+.github
+wrangler.jsonc
+.assetsignore
+**/README.md
+**/*.md
+**/unity-optional

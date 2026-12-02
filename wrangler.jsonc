@@ -1,0 +1,11 @@
+{
+  // marchharegames.com: a static site served by Cloudflare Workers (no server code).
+  // "name" must match the Worker's name in the Cloudflare dashboard.
+  "name": "marchharegames",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
