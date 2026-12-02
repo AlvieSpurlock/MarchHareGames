@@ -61,7 +61,7 @@
       <div class="wrap reveal">
         <p class="kicker">~ welcome, wanderer ~</p>
         <img class="hero-logo" src="assets/logos/march-hare.webp" alt="">
-        <h1 class="home-title">March Hare Games</h1>
+        <h1 class="sr-only">March Hare Games</h1>
         <p class="tagline">An independent game studio from Lubbock, Texas. Games built by a player, for the players, and played to the last inch before they ever reach you.</p>
         <div class="actions">
           <a class="btn" href="games.html">Explore Our Games</a>
@@ -74,9 +74,8 @@
     <section class="section stats-band">
       <div class="wrap">
         <div class="stats reveal">
-          <div class="stat"><b>4</b><span>games and counting</span></div>
-          <div class="stat"><b>7</b><span>game modes in Mimic Masters</span></div>
-          <div class="stat"><b>Free</b><span>demo, right in your browser</span></div>
+          <div class="stat"><b data-game-count>4</b><span>games and counting</span></div>
+          <div class="stat"><b>By a Player</b><span>games built for every player</span></div>
           <div class="stat"><b>Lubbock</b><span>Texas, USA</span></div>
         </div>
       </div>
@@ -291,6 +290,12 @@
     </div>
   </footer>
 
+  <script>
+  (function () {
+    var n = document.querySelectorAll(".tiles .tile").length, el = document.querySelector("[data-game-count]");
+    if (el && n) el.textContent = n;
+  })();
+  </script>
   <script src="main.js"></script>
   <script src="assets/traffic.js" defer></script>
 </body>
