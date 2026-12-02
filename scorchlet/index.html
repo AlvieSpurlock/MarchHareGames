@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scorchlet · Raise, play & grow with your dragon</title>
+  <meta name="description" content="Scorchlet is a cozy dragon companion game. Raise, play and grow with your own little dragon through minigames, treats and tickles. Windows &amp; Linux. By March Hare Games.">
+  <meta name="theme-color" content="#140d2e">
+  <link rel="icon" href="../assets/logos/scorchlet.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/product.css">
+  <link rel="stylesheet" href="../assets/app.css">
+  <link rel="stylesheet" href="../assets/transparency.css">
+  <style>
+    :root {
+      --bg: #120b28; --bg2: #1a1138;
+      --panel: #2a1d55; --panel2: #1d1440; --line: #5a46a8;
+      --text: #fff8ee; --muted: #cbbfe8;
+      --a1: #ff8a3d; --a1d: #b4511a;
+      --a2: #3fa9ff; --a2d: #1c5fa8;
+      --a3: #a55cff; --a3d: #5a2bb0;
+      --neon: #5fd0ff; --neon2: #ffb547;
+      --head: 'Lilita One', 'Trebuchet MS', sans-serif;
+      --body: 'Nunito', system-ui, sans-serif;
+      --bevel: rgba(255,214,140,.35);
+    }
+    body { background: radial-gradient(ellipse 80% 50% at 50% 0%, #2a1a5e, transparent 70%), var(--bg); }
+    .p-hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, transparent 60%, rgba(255,150,80,.18)); }
+    .p-hero .panel { background: linear-gradient(180deg, rgba(42,29,85,.92), rgba(29,20,64,.92)); }
+    .hero-logo { width: min(330px, 72%); animation: bob 5s ease-in-out infinite; }
+    @keyframes bob { 50% { transform: translateY(-10px) rotate(-1.5deg); } }
+    @media (prefers-reduced-motion: reduce) { .hero-logo { animation: none; } }
+    .tagline { font-weight: 700; }
+    .card .ico { background: radial-gradient(circle at 40% 35%, #ffcf7a, #ff8a3d 60%, #b4511a); border-color: #000; }
+    .lang { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .lang span { padding: 8px 16px; border-radius: 999px; background: rgba(95,208,255,.12); border: 2px solid rgba(95,208,255,.45); font-weight: 700; }
+    .lang span.native { background: rgba(255,181,71,.18); border-color: var(--neon2); }
+    .taste { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
+    .taste div { border-radius: 14px; padding: 16px; text-align: center; border: 2px solid; }
+    .taste .like { border-color: #ff7aa8; background: rgba(255,122,168,.1); }
+    .taste .dislike { border-color: #a55cff; background: rgba(165,92,255,.12); }
+    .taste b { display: block; font-family: var(--head); font-weight: 400; font-size: 1.3rem; }
+    .notice { text-align: center; color: var(--neon2); font-weight: 800; margin: 0 0 6px; }
+    .p-hero { background: linear-gradient(180deg, rgba(18,11,40,.25) 0%, rgba(18,11,40,.45) 60%, #120b28 100%), url(img/village.webp) center 30% / cover no-repeat; }
+    .a-hero { background: linear-gradient(90deg, rgba(18,11,40,.95) 0%, rgba(18,11,40,.8) 45%, rgba(18,11,40,.35) 100%), url(img/village.webp) center 30% / cover no-repeat; }
+    .a-hero h1 { color: #fff8ee; text-shadow: 0 3px 0 #2a1650; }
+    .game-logo { width: min(380px, 80%); }
+  </style>
+</head>
+<body class="scorchlet">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="crumb"><div class="wrap">
+    <a class="crumb-home" href="../index.html"><img src="../assets/logos/march-hare.webp" alt=""><span>March Hare <small>Games</small></span></a>
+    <a class="crumb-back" href="../index.html#games">← Back to all games</a>
+  </div></div>
+
+  <header class="p-nav">
+    <div class="wrap">
+      <a class="wordmark" href="#main"><img src="../assets/logos/scorchlet.webp" alt=""><span>SCORCH<em>LET</em></span></a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="p-links">
+        <a href="#dragon">Your Dragon</a>
+        <a href="#minigames">Minigames</a>
+        <a href="#everyone">Accessibility</a>
+        <a href="#look">Gallery</a>
+        <a href="#giving">Giving</a>
+        <a href="#community">Support</a>
+        <a class="btn small" href="https://marchharegames.itch.io/scorchlet" target="_blank" rel="noopener">Get Scorchlet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="a-hero"><div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow"><span>🐉</span> Scorchlet · Windows &amp; Linux</span>
+        <h1>Raise, play &amp; grow with your very own dragon.</h1>
+        <p class="lead">A cozy dragon companion game. Feed it, tickle it, take it flying and watch it sleep. You are its whole world, and it's yours.</p>
+        <div class="actions">
+          <a class="btn" href="https://marchharegames.itch.io/scorchlet" target="_blank" rel="noopener">Get it · $4.99+</a>
+          <a class="btn b2" href="#dragon">Meet your dragon</a>
+        </div>
+        <p class="hero-note">Pay what you want from $4.99 · 15% goes to the Organization for Autism Research</p>
+        <p class="hero-note"><a href="#press">As featured in the Odessa American →</a></p>
+      </div>
+      <div class="visual reveal"><img class="hero-logo game-logo" src="../assets/logos/scorchlet.webp" alt="Scorchlet"></div>
+    </div></section>
+
+    <!-- ============ AT A GLANCE ============ -->
+    <section class="glance">
+      <div class="wrap">
+        <div class="panel reveal">
+          <h2>At a Glance</h2>
+          <div class="tiles">
+            <div class="tile"><b>100</b><span>possible dragon looks</span></div>
+            <div class="tile"><b>3</b><span>minigames: hunt, fly, mine</span></div>
+            <div class="tile"><b>12</b><span>languages</span></div>
+            <div class="tile"><b>8</b><span>tickle animations</span></div>
+            <div class="tile"><b>≤ 3</b><span>buttons to play</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRAILER ============ -->
+    <section class="p-section" id="trailer"><div class="wrap">
+      <h2 class="neon">Watch the Trailer</h2>
+      <p class="lede" style="text-align:center">Meet your dragon.</p>
+      <div class="demo reveal"><iframe src="https://www.youtube-nocookie.com/embed/u4AS8GVXCNI" title="Scorchlet trailer" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+    </div></section>
+
+    <!-- ============ YOUR DRAGON ============ -->
+    <section class="p-section" id="dragon">
+      <div class="wrap">
+        <h2 class="neon">Your Dragon</h2>
+        <p class="lede">Scorchlet is a cute little dragon that you get to watch grow. You watch it play, sleep, and eat, and it gives you love every chance it gets.</p>
+        <div class="cards">
+          <div class="card reveal"><div class="ico">🥚</div><h3>Watch It Grow</h3><p>From hatchling to high-flyer. Watch your dragon play, nap and munch its way through each day.</p></div>
+          <div class="card reveal"><div class="ico">💞</div><h3>Bond Your Way</h3><p>Feed it and watch it sleep, or go the Treats &amp; Tickle route for a bonus on your next minigame.</p></div>
+          <div class="card reveal"><div class="ico">⛏️</div><h3>Earn &amp; Upgrade</h3><p>Mine for money to buy toys, treats, snacks and upgrades to the food bowl.</p></div>
+          <div class="card reveal"><div class="ico">🍖</div><h3>Hunt for Food</h3><p>Head out hunting to gather food and keep your little critter's belly full.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DEEP DIVE ============ -->
+    <section class="p-section">
+      <div class="wrap rows">
+        <div class="row reveal">
+          <div class="row-media"><img src="img/treats.webp" alt="A wooden table set with snacks and treats"></div>
+          <div>
+            <h3>Bonding</h3>
+            <p>There are lots of ways to bond with Scorchlet. Keep it simple by feeding and watching it sleep, or get hands-on with treats and tickles.</p>
+            <ul>
+              <li><b>Core:</b> Feed &amp; Sleep</li>
+              <li><b>Treat:</b> Snack &amp; Sweet</li>
+              <li><b>Tickle:</b> 8 different animations to discover</li>
+              <li>Treats &amp; Tickles earn a bonus on your next minigame (except Hunting). It resets when Home loads again.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="row reveal">
+          <div class="row-media"><img src="img/dragon-play.webp" alt="Scorchlet playing in the grass"></div>
+          <div>
+            <h3>One of a Kind</h3>
+            <p>Every new save rolls a brand-new dragon. Its body (pool of 4), color (5 per body) and eyes (5 per body) are all randomized. Then come its tastes.</p>
+            <div class="taste">
+              <div class="like"><b>Liked</b>Happy animation, hearts pop above</div>
+              <div class="dislike"><b>Disliked</b>Sad, angry or scared, with purple smoke</div>
+            </div>
+            <p style="margin-top:12px">There are 10 snacks, and each dragon loves or hates them differently. Learn what yours likes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MINIGAMES ============ -->
+    <section class="p-section" id="minigames">
+      <div class="wrap">
+        <h2 class="neon alt">3 Minigames</h2>
+        <p class="lede">There's more to do than feed your dragon and watch it sleep.</p>
+        <div class="rows">
+          <div class="row reveal">
+            <div class="row-media"><img src="img/flying.webp" alt="Flying through the night sky"></div>
+            <div>
+              <h3>Flappy Dragon</h3>
+              <p>Scorchlet has to learn to fly! Take it flying once every in-game day and watch those little wings get stronger.</p>
+            </div>
+          </div>
+          <div class="row reveal">
+            <div class="row-media"><img src="img/mining.webp" alt="Mining by lantern light"></div>
+            <div>
+              <h3>Mining</h3>
+              <p>Head into the mines at night to earn money for snacks, food bowl upgrades and toys.</p>
+              <ul><li>Night-time only</li><li>Funds every treat and toy</li></ul>
+            </div>
+          </div>
+        </div>
+        <div class="cards" style="margin-top:34px">
+          <div class="card reveal"><div class="ico">🏹</div><h3>Hunting</h3><p>Go hunting to fill up on food for Scorchlet.</p></div>
+          <div class="card reveal"><div class="ico">🏡</div><h3>Home</h3><p>Where you and Scorchlet hang out, play and bond.</p></div>
+          <div class="card reveal"><div class="ico">🛖</div><h3>The Hut</h3><p>Head to the Hut to skip the night and start a new day.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ACCESSIBILITY ============ -->
+    <section class="p-section" id="everyone">
+      <div class="wrap">
+        <h2 class="neon">Built for Everyone</h2>
+        <p class="lede">Scorchlet was built so every traveler can join the journey, no matter how they play.</p>
+        <div class="cards">
+          <div class="card reveal"><div class="ico">🎨</div><h3>Color-blind Friendly</h3><p>Clear shapes and strong contrast throughout the UI.</p></div>
+          <div class="card reveal"><div class="ico">🎮</div><h3>Simple Controls</h3><p>No more than 3 buttons or a single joystick combo, with full controller support.</p></div>
+          <div class="card reveal"><div class="ico">🔇</div><h3>Playable Without Audio</h3><p>No game-changing sound cues, and never more than three sounds at once.</p></div>
+          <div class="card reveal"><div class="ico">🧮</div><h3>Gentle Math</h3><p>Minimal text and numbers, with upgrades designed for young and neurodivergent players.</p></div>
+          <div class="card reveal"><div class="ico">🤲</div><h3>Built with Tremors in Mind</h3><p>Large, standout core buttons for comfort and clarity.</p></div>
+          <div class="card reveal"><div class="ico">🔉</div><h3>Balanced Stimulation</h3><p>One strong sound, up to two soft ones. Calm, never overwhelming.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LANGUAGES ============ -->
+    <section class="p-section" id="languages">
+      <div class="wrap">
+        <h2 class="neon alt">12 Languages</h2>
+        <p class="lede">English is Scorchlet's native tongue, and it's localized into 11 more. Spot a mistake? Corrections are always welcome.</p>
+        <div class="lang reveal">
+          <span class="native">English</span><span>简体中文</span><span>Español</span><span>Português</span><span>Français</span><span>Deutsch</span><span>Русский</span><span>日本語</span><span>한국어</span><span>Türkçe</span><span>Tiếng Việt</span><span>Bahasa Indonesia</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="p-section" id="look">
+      <div class="wrap">
+        <h2 class="neon">Take a Look</h2>
+        <div class="gallery reveal">
+          <button aria-label="View screenshot"><img src="img/banner.webp" alt="Scorchlet key art"></button>
+          <button aria-label="View screenshot"><img src="img/village.webp" alt="The village by day"></button>
+          <button aria-label="View screenshot"><img src="img/dragon-play.webp" alt="Scorchlet at play"></button>
+          <button aria-label="View screenshot"><img src="img/treats.webp" alt="Treats on the table"></button>
+          <button aria-label="View screenshot"><img src="img/flying.webp" alt="Flying at night"></button>
+          <button aria-label="View screenshot"><img src="img/mining.webp" alt="Mining"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRESS ============ -->
+    <section class="p-section" id="press">
+      <div class="wrap">
+        <a class="press-feature reveal" href="https://www.oaoa.com/local-news/local-game-designer-builds-dragon-simulator-game/" target="_blank" rel="noopener">
+          <span class="pf-label">In the News</span>
+          <span class="pf-title">Local game designer builds dragon simulator game</span>
+          <span class="pf-quote">"I went out of my way to make sure this game can be played by anyone."</span>
+          <span class="pf-src">Alvie Spurlock, in the Odessa American · Read the story →</span>
+        </a>
+        <div class="panel reveal" style="text-align:center">
+          <p class="notice">Perfect for cozy game streamers</p>
+          <h2 style="font-family:var(--head);font-weight:400;margin:0 0 8px;font-size:1.9rem">Bite-sized, colorful, endlessly replayable</h2>
+          <p style="color:var(--muted);max-width:620px;margin:0 auto 18px">All screenshots and promo images are free to use. Grab the <b>Scorchlet: Press Assets</b> zip on itch.io. It includes Scorchlet's official color swatches.</p>
+          <a class="btn b2" href="https://marchharegames.itch.io/scorchlet" target="_blank" rel="noopener">Get the Press Assets</a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="p-section" id="giving">
+      <div class="wrap">
+        <h2 class="neon alt">Giving Back</h2>
+        <div class="panel reveal">
+          <p class="giving-intro"><b>15%</b> of everything Scorchlet makes after platform cuts goes to the <a href="https://researchautism.org" target="_blank" rel="noopener">Organization for Autism Research</a>, sent at the end of every month. Scorchlet was built so every traveler can join the journey, so its giving goes to research that helps autistic people and their families. Here is every cent: what came in, what I gave, and what I kept.</p>
+          <div data-tracker="scorchlet" data-root="../" data-more="../transparency.html#scorchlet"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-section community" id="community">
+      <div class="wrap">
+        <div class="panel reveal">
+          <h2>Help Scorchlet grow</h2>
+          <p>Donate when you download, or chip in on the official GoFundMe. Donations unlock a Google Play test page and new toys, snacks, interactions and surprises. Can't donate? Totally okay. Having fun is what matters most, and sharing this page with a friend helps a ton.</p>
+          <div class="socials">
+            <a href="https://www.youtube.com/@HattersMania" target="_blank" rel="noopener" aria-label="YouTube"><img src="../assets/social/youtube.webp" alt=""></a>
+<a href="https://www.twitch.tv/hattersmania" target="_blank" rel="noopener" aria-label="Twitch"><img src="../assets/social/twitch.webp" alt=""></a>
+<a href="https://bsky.app/profile/alviespurlock.bsky.social" target="_blank" rel="noopener" aria-label="Bluesky"><img src="../assets/social/bluesky.webp" alt=""></a>
+<a href="https://mastodon.social/@alviespurlock" target="_blank" rel="me noopener" aria-label="Mastodon"><img src="../assets/social/mastodon.svg" alt=""></a>
+<a href="https://www.instagram.com/hattersmania/" target="_blank" rel="noopener" aria-label="Instagram"><img src="../assets/social/instagram.webp" alt=""></a>
+<a href="https://www.facebook.com/profile.php?id=61559210605002" target="_blank" rel="noopener" aria-label="Facebook"><img src="../assets/social/facebook.webp" alt=""></a>
+          </div>
+          <div class="actions">
+            <a class="btn" href="https://marchharegames.itch.io/scorchlet" target="_blank" rel="noopener">Get it on itch.io</a>
+            <a class="btn b3" href="https://gofund.me/e0174908a" target="_blank" rel="noopener">Support on GoFundMe</a>
+            <a class="btn dark" href="../index.html">More March Hare Games</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="p-footer">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <a class="wordmark" href="#main"><img src="../assets/logos/scorchlet.webp" alt=""><span>SCORCH<em>LET</em></span></a>
+          <p>A cozy dragon companion game. You are their whole world, and they are yours.</p>
+        </div>
+        <div>
+          <h4>Play</h4>
+          <ul>
+            <li><a href="https://marchharegames.itch.io/scorchlet" target="_blank" rel="noopener">Get Scorchlet</a></li>
+            <li><a href="#dragon">Your Dragon</a></li>
+            <li><a href="#minigames">Minigames</a></li>
+            <li><a href="#look">Gallery</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#everyone">Accessibility</a></li>
+            <li><a href="#languages">Languages</a></li>
+            <li><a href="#press">Press assets</a></li>
+            <li><a href="../index.html">March Hare Games</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Community</h4>
+          <ul>
+            <li><a href="#giving">Giving Back</a></li>
+            <li><a href="../transparency.html">Studio transparency</a></li>
+            <li><a href="https://gofund.me/e0174908a" target="_blank" rel="noopener">GoFundMe</a></li>
+            <li><a href="../index.html#hang-out">All socials</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <span>© <span data-year>2026</span> March Hare Games, LLC. All rights reserved. · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../support.html">Support</a></span>
+        <a href="#main">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+  <script src="../assets/product.js"></script>
+  <script src="../data/games.js"></script>
+  <script src="../assets/transparency.js"></script>
+</body>
+</html>
