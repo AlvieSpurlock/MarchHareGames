@@ -1,5 +1,9 @@
 # Short and older addresses
-/games.html          /                 301
-/games               /                 301
-/giving              /transparency     301
-/charity             /transparency     301
+/giving              /                 301
+/charity             /                 301
+/transparency               /                 301
+/transparency.html          /                 301
+/mimic-masters/charity      /mimic-masters/   301
+/mimic-masters/charity.html /mimic-masters/   301
+/mimic-masters/transparency      /mimic-masters/   301
+/mimic-masters/transparency.html /mimic-masters/   301

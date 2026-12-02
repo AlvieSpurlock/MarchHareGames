@@ -1,0 +1,22 @@
+{
+  "_help": "One entry per game. Edit a game's switches, then run: node tools/build-privacy.mjs  (Cloudflare runs it on every push). Each game's policy is written to <slug>/privacy.html. Switches: ads (Appodeal ads), diagnostics (Sentry crash/error reports), ageCheck (birth month/year screen), notifications (local reminders), online (downloads files such as translations or images), mobile (iOS/Android store app: tracking prompt, advertising ID controls).",
+  "studio": { "company": "March Hare Games, LLC", "city": "Lubbock, Texas, USA", "email": "support@marchharegames.com", "site": "https://marchharegames.com" },
+  "games": [
+    { "slug": "mimic-masters", "name": "Mimic Masters", "effective": "December 2, 2026",
+      "about": "a free, ad-supported memory game for iOS and Android",
+      "covers": "the Mimic Masters mobile app",
+      "ads": true, "diagnostics": true, "ageCheck": true, "notifications": true, "online": true, "mobile": true },
+    { "slug": "scorchlet", "name": "Scorchlet", "effective": "December 2, 2026",
+      "about": "a dragon-raising game you download from itch.io",
+      "covers": "the Scorchlet game",
+      "ads": false, "diagnostics": false, "ageCheck": false, "notifications": false, "online": false, "mobile": false },
+    { "slug": "hero-impervious", "name": "Hero Impervious", "effective": "December 2, 2026",
+      "about": "a game for Windows you download from itch.io",
+      "covers": "the Hero Impervious game",
+      "ads": false, "diagnostics": false, "ageCheck": false, "notifications": false, "online": false, "mobile": false },
+    { "slug": "we-built-this-city", "name": "We Built This City: Farmer Edition", "effective": "December 2, 2026",
+      "about": "a farm game you download from itch.io",
+      "covers": "the We Built This City: Farmer Edition game",
+      "ads": false, "diagnostics": false, "ageCheck": false, "notifications": false, "online": false, "mobile": false }
+  ]
+}

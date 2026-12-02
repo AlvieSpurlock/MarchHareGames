@@ -168,10 +168,6 @@ a { color: var(--neon); text-underline-offset: 3px; }
 .js .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; transition: none; } }
 
-/* ---------- Giving Back (charity tracker) ---------- */
-.giving-intro { text-align: center; color: var(--muted); max-width: 720px; margin: 0 auto 22px; font-size: 1.05rem; }
-.giving-intro b { color: var(--neon2); font-size: 1.15em; }
-.giving-intro a { color: var(--neon); font-weight: 700; }
 
 /* ---------- Return bar (every product site, brand-wide) ---------- */
 .crumb { background: #07060a; border-bottom: 1px solid rgba(255,255,255,.08); font-size: .9rem; }

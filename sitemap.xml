@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://marchharegames.com/about</loc></url>
+  <url><loc>https://marchharegames.com/games</loc></url>
   <url><loc>https://marchharegames.com/hero-impervious/</loc></url>
+  <url><loc>https://marchharegames.com/hero-impervious/privacy</loc></url>
   <url><loc>https://marchharegames.com/</loc></url>
   <url><loc>https://marchharegames.com/mimic-masters/about-creator</loc></url>
   <url><loc>https://marchharegames.com/mimic-masters/accessibility</loc></url>
@@ -8,7 +11,6 @@
   <url><loc>https://marchharegames.com/mimic-masters/android-tester</loc></url>
   <url><loc>https://marchharegames.com/mimic-masters/battle-for-time</loc></url>
   <url><loc>https://marchharegames.com/mimic-masters/cadence-tracker</loc></url>
-  <url><loc>https://marchharegames.com/mimic-masters/charity</loc></url>
   <url><loc>https://marchharegames.com/mimic-masters/classic</loc></url>
   <url><loc>https://marchharegames.com/mimic-masters/community</loc></url>
   <url><loc>https://marchharegames.com/mimic-masters/contact</loc></url>
@@ -34,11 +36,12 @@
   <url><loc>https://marchharegames.com/mimic-masters/signup-store</loc></url>
   <url><loc>https://marchharegames.com/mimic-masters/store-network</loc></url>
   <url><loc>https://marchharegames.com/mimic-masters/support</loc></url>
-  <url><loc>https://marchharegames.com/mimic-masters/transparency</loc></url>
+  <url><loc>https://marchharegames.com/press</loc></url>
   <url><loc>https://marchharegames.com/privacy</loc></url>
   <url><loc>https://marchharegames.com/scorchlet/</loc></url>
+  <url><loc>https://marchharegames.com/scorchlet/privacy</loc></url>
   <url><loc>https://marchharegames.com/support</loc></url>
   <url><loc>https://marchharegames.com/terms</loc></url>
-  <url><loc>https://marchharegames.com/transparency</loc></url>
   <url><loc>https://marchharegames.com/we-built-this-city/</loc></url>
+  <url><loc>https://marchharegames.com/we-built-this-city/privacy</loc></url>
 </urlset>
