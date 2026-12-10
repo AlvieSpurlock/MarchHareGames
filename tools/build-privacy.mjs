@@ -12,14 +12,14 @@ const dir = join(ROOT, "tools", "privacy");
 const template = readFileSync(join(dir, "template.html"), "utf8").replace(/<!--[\s\S]*?-->\s*/, "");
 const shell = readFileSync(join(dir, "shell.html"), "utf8");
 const { studio, games } = JSON.parse(readFileSync(join(dir, "games.json"), "utf8"));
-const SWITCHES = ["ads", "diagnostics", "ageCheck", "notifications", "online", "mobile"];
+const SWITCHES = ["ads", "diagnostics", "ageCheck", "notifications", "online", "mobile", "unity", "purchases"];
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 function render(game) {
   for (const k of ["slug", "name", "effective", "about", "covers"]) if (!game[k]) throw new Error(`games.json: ${game.slug || "?"} is missing "${k}"`);
   const flags = {};
   for (const k of SWITCHES) flags[k] = game[k] === true;
-  flags.connects = flags.ads || flags.diagnostics || flags.online;
+  flags.connects = flags.ads || flags.diagnostics || flags.online || flags.unity;
   flags.offline = !flags.connects;
 
   // 1. conditional blocks, innermost first

@@ -7,5 +7,3 @@
 /assets/*
   Cache-Control: public, max-age=604800
 
-/mimic-masters/play/Build/*
-  Cache-Control: public, max-age=86400

@@ -1,6 +1,6 @@
 /* Page-view counter for marchharegames.com (the home pages and each game's site).
    - Sends exactly two fields: p = page, s = source. No cookies, no visitor ID.
-   - p names the site and the page: march-hare.index.html, mimic-masters.play.html, scorchlet.index.html ...
+   - p names the site and the page: march-hare.index.html, scorchlet.index.html ...
    - s = ?src= / ?utm_source= tag, else "site" (from this site), "from:<host>" or "direct".
    - Skips localhost, Do Not Track / Global Privacy Control, bots and prerendering, and any device
      opted out with ?notrack=1 (?notrack=0 counts it again). Counts each page once per tab visit.
@@ -20,7 +20,7 @@
     if (navigator.doNotTrack === "1" || window.doNotTrack === "1" || navigator.globalPrivacyControl || document.prerendering) return;
     if (navigator.webdriver || /bot|crawl|spider|slurp|headless|lighthouse|preview/i.test(navigator.userAgent)) return;
 
-    // Which site and page: /mimic-masters/play.html -> mimic-masters.play.html; root pages -> march-hare.<page>
+    // Which site and page: /scorchlet/index.html -> scorchlet.index.html; root pages -> march-hare.<page>
     var segs = L.pathname.toLowerCase().split("/").filter(Boolean);
     var file = /\.html$/.test(segs[segs.length - 1] || "") ? segs.pop() : "index.html";
     var folder = segs[segs.length - 1] || "";
@@ -29,7 +29,7 @@
     var page = (site + "." + file).slice(-65);
 
     // The studio sites whose pages are counted (a page in any other folder isn't).
-    var SITES = ["march-hare", "mimic-masters", "scorchlet", "hero-impervious", "we-built-this-city"];
+    var SITES = ["march-hare", "scorchlet", "hero-impervious", "we-built-this-city"];
     var src = (q.get("src") || q.get("utm_source") || "").toLowerCase();
     if (!src) {
       try {

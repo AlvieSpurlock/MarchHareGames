@@ -6,7 +6,7 @@
     <h2 data-top="key">       becomes a numbered section (1., 2. ...)
     <h3 data-sub="key">       becomes a numbered subsection (3.1, 3.2 ...)
     {{ref:key}}               becomes "Section 3.4" (or whatever number that section ends up with)
-  Extra switches worked out by the script: connects (ads, diagnostics or online), offline (none of them).
+  Extra switches worked out by the script: connects (ads, diagnostics, online or unity), offline (none of them).
 -->
 <p class="doc-date">Effective {{effective}}</p>
 
@@ -15,10 +15,13 @@
 <p>{{name}} is {{about}}. It doesn't connect to the internet, has no accounts and no ads, and doesn't collect any personal information. Everything it saves stays on your device.</p>
 {{/if}}
 {{#if connects}}
-<p>{{name}} is {{about}}. It has no accounts, no sign-in and no game server run by us. Almost everything the game records stays on your device.</p>
+{{#if !unity}}<p>{{name}} is {{about}}. It has no accounts, no sign-in and no game server run by us. Almost everything the game records stays on your device.</p>{{/if}}
+{{#if unity}}<p>{{name}} is {{about}}. It has no accounts and no sign-in: no name, email or password. It uses Unity Gaming Services for a random player ID, optional cloud save, leaderboards and, where allowed, game statistics.</p>{{/if}}
 <ul>
   <li>We do not ask for your name, email address, phone number, contacts, photos, camera, microphone or location.</li>
-  <li>Your saved progress and settings{{#if ageCheck}}, and your birth month and year,{{/if}} are kept only on your device.</li>
+  {{#if !unity}}<li>Your saved progress and settings{{#if ageCheck}}, and your birth month and year,{{/if}} are kept only on your device.</li>{{/if}}
+  {{#if unity}}<li>Your saved progress and settings are kept on your device, and a copy is kept with Unity only if you turn on cloud save.{{#if ageCheck}} Your birth month and year never leave your device.{{/if}} Settings &gt; Delete my data erases all of it ({{ref:unity}}).</li>{{/if}}
+  {{#if purchases}}<li>Purchases are paid through Apple or Google. We never see your payment details ({{ref:purchases}}).</li>{{/if}}
   {{#if ads}}<li>Advertising partners receive device and advertising data so they can show ads. This is the main way information leaves your device.</li>
   <li>You can limit ad tracking at any time using the controls described in {{ref:ads}}.</li>{{/if}}
   {{#if diagnostics}}<li>The game sends error reports, app logs and performance numbers to Sentry, a diagnostics service, so we can fix bugs and crashes. These contain no name, contact details, location or birth date ({{ref:diagnostics}}).</li>{{/if}}
@@ -28,6 +31,7 @@
 
 <h2 data-top="who">Who we are</h2>
 <p>{{name}} is published by {{company}} ("we", "us", "our"), based in {{city}}. {{#if connects}}We are the controller of the limited information described in this policy. {{/if}}You can reach us at <a href="mailto:{{email}}">{{email}}</a>.</p>
+{{#if unity}}<p>Unity Technologies processes the Unity Gaming Services data described in {{ref:unity}} for us, under its own terms and the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a>.</p>{{/if}}
 {{#if ads}}<p>Our advertising partners act as independent controllers of the data their software collects. Their own privacy policies apply to that data.</p>{{/if}}
 
 <h2 data-top="info">Information the game handles</h2>
@@ -45,7 +49,7 @@
 <ul>
   <li>When: as you play and when you change a setting.</li>
   <li>Where it is kept: on your device.</li>
-  <li>Leaves your device: {{#if diagnostics}}Your saved game data and settings do not. Summary numbers for each run and which settings are turned on are included in diagnostics data, see {{ref:diagnostics}}.{{/if}}{{#if !diagnostics}}No.{{/if}}</li>
+  <li>Leaves your device: {{#if unity}}Only if you turn on cloud save, and as game statistics where allowed, see {{ref:unity}}. {{/if}}{{#if diagnostics}}Your saved game data and settings do not. Summary numbers for each run and which settings are turned on are included in diagnostics data, see {{ref:diagnostics}}.{{/if}}{{#if !diagnostics}}{{#if !unity}}No.{{/if}}{{/if}}</li>
 </ul>
 {{#if notifications}}
 <h3 data-sub="notifications">Notification schedule and permission status</h3>
@@ -62,6 +66,31 @@
   <li>When: when ads are requested or shown.</li>
   <li>Where it is kept: collected directly by advertising software in the app.</li>
   <li>Leaves your device: Yes, to Appodeal and its advertising network partners.</li>
+</ul>
+{{/if}}
+{{#if unity}}
+<h3 data-sub="unity">Player ID, cloud save, leaderboards and game statistics</h3>
+<p>The game uses Unity Gaming Services, operated by Unity Technologies (unity.com), for the following.</p>
+<ul>
+  <li>Player ID. A random ID created when the game first connects. It is not your name, email or advertising identifier, and it is how the services below tell players apart.</li>
+  <li>Cloud save. A copy of your saved progress and settings, kept with Unity only if you turn cloud save on in Settings, so you can continue on another phone.</li>
+  <li>Leaderboards and shared features. Your scores, with a player name made up by the game, and the run or team details a feature needs (such as clubs, guilds or replays). Other players can see these.</li>
+  <li>Game settings downloads. The game fetches its current settings (such as event dates and balance) from Unity when it starts.</li>
+  <li>Game statistics. Which screens you open, how far you get, rewards and offers accepted or declined, purchases made in the game, and device model, operating system, language, country and app version. These are collected only from players of known age who are not under the age threshold, and only where no consent form is required. Players in the EEA, the UK and other regions that need a consent form do not send them.</li>
+</ul>
+<ul>
+  <li>When: when the game starts and while you play, as described above.</li>
+  <li>Where it is kept: with Unity, which stores it for us.</li>
+  <li>Leaves your device: Yes, to Unity. See the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a>.</li>
+</ul>
+{{/if}}
+{{#if purchases}}
+<h3 data-sub="purchases">Purchases</h3>
+<p>What you bought in the game and the store's receipt for it. Payment is handled entirely by Apple or Google under their own privacy policies; we never see your card, bank or store account details.</p>
+<ul>
+  <li>When: when you buy something or tap Restore purchases.</li>
+  <li>Where it is kept: on your device, with the store that sold it{{#if unity}}, and in your cloud save if it is on{{/if}}.</li>
+  <li>Leaves your device: The receipt is checked with the store that issued it.{{#if unity}} Purchases also appear in game statistics where those are allowed.{{/if}}</li>
 </ul>
 {{/if}}
 {{#if online}}
@@ -82,7 +111,7 @@
   <li>Leaves your device: Yes, to Sentry. It does not include your name, contact details, advertising identifier, location, birth date or age. The installation ID is random, is not linked to your identity or your advertising identifier, and is reset if you delete the app. Your IP address is used to deliver the data but is not stored with it.</li>
 </ul>
 {{/if}}
-<p>We do not collect your name, email address, phone number, precise birth date, location, contacts, photos, camera or microphone input, health data or payment information. The game has no chat, no user profiles and no user-generated content.</p>
+<p>We do not collect your name, email address, phone number, precise birth date, location, contacts, photos, camera or microphone input, health data or payment information. The game has no chat, no user profiles and no user-generated content{{#if unity}} beyond the made-up player name and scores shown on leaderboards{{/if}}.</p>
 <p>If you buy the game, the store you buy it from (such as itch.io, Google Play or the App Store) handles payment under its own privacy policy; we never see your card details. If you contact us by email, we receive your email address and whatever you choose to write. We use it only to reply.</p>
 
 <h2 data-top="use">How information is used</h2>
@@ -97,6 +126,9 @@
   {{#if notifications}}<li><b>Send gameplay reminders.</b> Information: notification schedule. Legal basis: consent, given through the device notification permission.</li>{{/if}}
   {{#if ads}}<li><b>Show ads that fund the game.</b> Information: advertising and device data. Legal basis: consent where required by law, otherwise legitimate interest.</li>
   <li><b>Measure ad delivery, limit how often ads repeat, detect ad fraud.</b> Information: advertising and device data. Legal basis: legitimate interest.</li>{{/if}}
+  {{#if unity}}<li><b>Keep a cloud copy of your progress, run leaderboards and shared features, and update game settings.</b> Information: player ID, cloud save, scores. Legal basis: performance of our agreement with you; cloud save only with your choice.</li>
+  <li><b>Understand how the game is played so we can improve it.</b> Information: game statistics, where allowed. Legal basis: legitimate interest.</li>{{/if}}
+  {{#if purchases}}<li><b>Deliver and restore purchases.</b> Information: purchase records and receipts. Legal basis: performance of our agreement with you.</li>{{/if}}
   {{#if diagnostics}}<li><b>Find and fix errors, crashes and performance problems.</b> Information: diagnostics and performance data. Legal basis: legitimate interest in keeping the game working.</li>{{/if}}
 </ul>
 <p>We do not sell your information for money. We do not use it for automated decisions that have legal or similarly significant effects on you.</p>
@@ -124,6 +156,7 @@
 <ul>
   {{#if ads}}<li>Ad requests are flagged as child-directed and as coming from a user under the age of consent, so advertising partners are instructed not to serve personalized ads.</li>{{/if}}
   <li>We do not knowingly collect personal information from the player. The game has no accounts, chat or profiles through which a child could share it.</li>
+  {{#if unity}}<li>Game statistics are not sent. Cloud save and leaderboards still work with the random player ID and made-up name only.</li>{{/if}}
   {{#if diagnostics}}<li>Diagnostics data ({{ref:diagnostics}}) is still sent, because it is needed to keep the game working. It contains no name, contact details, location or birth date, and its random installation ID is used only to count how many devices an error affects, never for advertising or to build a profile.</li>{{/if}}
   {{#if mobile}}{{#if ads}}<li>The iOS tracking prompt is never shown.</li>{{/if}}{{/if}}
 </ul>
@@ -135,26 +168,29 @@
 <p>Parents and guardians can remove everything the game has stored by deleting the game. If you believe a child has provided personal information to us, contact us at <a href="mailto:{{email}}">{{email}}</a> and we will help.</p>
 
 <h2 data-top="storage">Storage, retention, security and transfers</h2>
-<p>Where data lives. Game data and settings{{#if ageCheck}}, and birth month and year,{{/if}} are stored in the game's own storage on your device. We operate no server that holds player data.</p>
+<p>Where data lives. Game data and settings{{#if ageCheck}}, and birth month and year,{{/if}} are stored in the game's own storage on your device.{{#if !unity}} We operate no server that holds player data.{{/if}}{{#if unity}} The data in {{ref:unity}} is stored with Unity; we run no server of our own.{{/if}}</p>
 <ul>
   <li>Everything stored by the game: kept until you delete the game or clear its data.</li>
   {{#if diagnostics}}<li>Diagnostics data: kept by Sentry for the retention period of our Sentry plan, then deleted automatically. This is at most 90 days.</li>{{/if}}
+  {{#if unity}}<li>Cloud save, player ID and leaderboard entries: kept by Unity until you use Settings &gt; Delete my data, which deletes them. Game statistics: kept by Unity under its retention rules; Delete my data asks Unity to delete them too.</li>{{/if}}
   {{#if ads}}<li>Data collected by advertising partners: kept according to their own retention policies.</li>{{/if}}
 </ul>
 {{#if mobile}}<p>Backups. Your device's operating system may include app data in backups you have enabled, such as iCloud or Google backups. Those backups are controlled by you and your platform provider.</p>{{/if}}
 <p>Security. On-device data is protected by your device's own security. No method of storage or transmission is completely secure, and we cannot guarantee absolute security.</p>
 {{#if diagnostics}}<p>International transfers. Sentry processes diagnostics data in the United States.</p>{{/if}}
+{{#if unity}}<p>International transfers. Unity may process data in the United States and other countries, under the safeguards described in its privacy policy.</p>{{/if}}
 
 <h2 data-top="rights">Your rights</h2>
 {{#if offline}}
 <p>Because the game sends nothing to us, we hold no information about you from it. Deleting the game removes everything it saved. Questions are welcome at <a href="mailto:{{email}}">{{email}}</a>.</p>
 {{/if}}
 {{#if connects}}
-<p>Deleting your data. The game has no account. {{#if diagnostics}}Diagnostics data is not tied to you, so we cannot look up which reports came from your device, and it is deleted automatically as described in {{ref:storage}}. {{/if}}Deleting the game, or clearing its storage, permanently erases everything it has saved. To request help{{#if ads}}, or to ask about data held by advertising partners{{/if}}, email <a href="mailto:{{email}}">{{email}}</a>.</p>
-<p>EEA, UK and Switzerland. You have the right to access, correct, erase, restrict or object to the processing of your personal data, the right to data portability, and the right to withdraw consent at any time. You may also complain to your local data protection authority. Because we hold no data that identifies you, most requests are fulfilled through the on-device controls above{{#if ads}} or by the relevant advertising partner{{/if}}. We will help direct your request.</p>
+<p>Deleting your data. {{#if !unity}}The game has no account. {{/if}}{{#if unity}}The game has no account with your name or email. Settings &gt; Delete my data erases your progress on this device, deletes your cloud save, player ID and leaderboard entries from Unity, and asks Unity to delete your game statistics. {{/if}}{{#if diagnostics}}Diagnostics data is not tied to you, so we cannot look up which reports came from your device, and it is deleted automatically as described in {{ref:storage}}. {{/if}}Deleting the game, or clearing its storage, permanently erases everything it has saved. To request help{{#if ads}}, or to ask about data held by advertising partners{{/if}}, email <a href="mailto:{{email}}">{{email}}</a>.</p>
+<p>EEA, UK and Switzerland. You have the right to access, correct, erase, restrict or object to the processing of your personal data, the right to data portability, and the right to withdraw consent at any time. You may also complain to your local data protection authority. Because we hold no data that identifies you by name, most requests are fulfilled through the in-game controls above{{#if ads}} or by the relevant advertising partner{{/if}}. We will help direct your request.</p>
 <p>California and other US states. Depending on where you live, you may have the right to know what personal information is collected, to delete it, to correct it, and to opt out of its sale or sharing for targeted advertising.</p>
 <ul>
   {{#if ads}}<li>Categories collected through advertising software: identifiers, internet or network activity, and general location.</li>{{/if}}
+  {{#if unity}}<li>Categories collected through Unity Gaming Services: a random player ID, device information, game progress and game usage. It is used only to run and improve the game, and is never sold or shared for advertising.</li>{{/if}}
   {{#if diagnostics}}<li>Categories collected through diagnostics software: a random installation ID, device information and app usage and performance data. It is used only to operate and fix the game, and is never sold or shared for advertising.</li>{{/if}}
   <li>We do not sell personal information for money.{{#if ads}} Allowing ad tracking may count as "sharing" or "sale" for targeted advertising under some state laws. To opt out, decline or revoke tracking using the controls in {{ref:ads}}.{{/if}}</li>
   <li>We will not treat you differently for exercising these rights. The game plays the same either way.</li>

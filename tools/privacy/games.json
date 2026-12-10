@@ -1,11 +1,7 @@
 {
-  "_help": "One entry per game. Edit a game's switches, then run: node tools/build-privacy.mjs  (Cloudflare runs it on every push). Each game's policy is written to <slug>/privacy.html. Switches: ads (Appodeal ads), diagnostics (Sentry crash/error reports), ageCheck (birth month/year screen), notifications (local reminders), online (downloads files such as translations or images), mobile (iOS/Android store app: tracking prompt, advertising ID controls).",
+  "_help": "One entry per game. Edit a game's switches, then run: node tools/build-privacy.mjs  (Cloudflare runs it on every push). Each game's policy is written to <slug>/privacy.html. Switches: ads (Appodeal ads), diagnostics (Sentry crash/error reports), ageCheck (birth month/year screen), notifications (local reminders), online (downloads files such as translations or images), mobile (iOS/Android store app: tracking prompt, advertising ID controls), unity (Unity Gaming Services: random player ID, optional cloud save, leaderboards, settings downloads, game statistics where allowed; every Wonderland Framework game), purchases (in-app purchases through Apple/Google).",
   "studio": { "company": "March Hare Games, LLC", "city": "Lubbock, Texas, USA", "email": "support@marchharegames.com", "site": "https://marchharegames.com" },
   "games": [
-    { "slug": "mimic-masters", "name": "Mimic Masters", "effective": "December 2, 2026",
-      "about": "a free, ad-supported memory game for iOS and Android",
-      "covers": "the Mimic Masters mobile app",
-      "ads": true, "diagnostics": true, "ageCheck": true, "notifications": true, "online": true, "mobile": true },
     { "slug": "scorchlet", "name": "Scorchlet", "effective": "December 2, 2026",
       "about": "a dragon-raising game you download from itch.io",
       "covers": "the Scorchlet game",
